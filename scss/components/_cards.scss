@@ -16,6 +16,26 @@
     border-radius: v.$radio-borde;
 }
 
+/* Imagen principal - Página Contacto */
+
+.imagen-contacto {
+    width: 100%;
+    margin: 1rem auto;
+    text-align: center;
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    figcaption {
+        margin-top: 0.75rem;
+        text-align: center;
+    }
+}
+
 /* Contenedores flexibles */
 .contenedor-servicios,
 .contenedor-pagina-servicios,
@@ -50,6 +70,72 @@
     border-radius: v.$radio-tarjeta;
 }
 
+/* Elementos de contacto por correo electrónico */
+
+.contacto-correo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 1rem;
+
+    img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Iconos de redes sociales - Página Contacto */
+
+.enlaces-redes {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-top: 1.5rem;
+
+    a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        text-decoration: none;
+        text-align: center;
+
+        img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+    }
+}
+
+/* Ajuste de altura - Tarjeta de correo */
+
+.tarjeta-correo {
+    align-self: flex-start;
+}
+
+/* Imágenes de las tarjetas de perfil */
+
+.tarjeta-perfil {
+    display: flex;
+    flex-direction: column;
+
+    img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: v.$radio-tarjeta;
+        margin-bottom: 1rem;
+    }
+}
+
 /* Cuadrícula de proyectos */
 .contenedor-proyectos {
     display: grid;
@@ -78,6 +164,21 @@
     }
 }
 
+/* TARJETAS DE ÁREAS DE TRABAJO - PÁGINA PROYECTOS */
+
+.tarjeta-area {
+    display: flex;
+    flex-direction: column;
+
+    img {
+        display: block;
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        margin-bottom: 0.75rem;
+    }
+}
+
 /* Efecto visual de las tarjetas Bootstrap */
 
 .card {
@@ -90,3 +191,174 @@
     }
 }
 
+/* TARJETAS DE SERVICIOS - PÁGINA DE INICIO */
+
+.tarjeta-servicio-inicio {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .imagen-servicio-inicio {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .card-title {
+        min-height: 3.5rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .card-text {
+        flex-grow: 1;
+    }
+
+    .btn-servicio-inicio {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+}
+
+/* IMAGEN DE PERFIL - PÁGINA SOBRE MÍ */
+
+.imagen-perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 1.5rem auto;
+
+    img {
+        width: 100%;
+        max-width: 900px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    figcaption {
+        width: 100%;
+        text-align: center;
+        margin-top: 0.75rem;
+    }
+}
+
+/* IMAGEN PRINCIPAL - PÁGINA PROYECTOS */
+
+.imagen-proyectos {
+    width: 100%;
+    margin: 1.5rem auto;
+    text-align: center;
+
+    img {
+        display: block;
+        width: 100%;
+        max-width: none;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    figcaption {
+        margin-top: 0.75rem;
+        text-align: center;
+    }
+}
+
+/* GALERÍA DE REFERENCIAS VISUALES - PROYECTOS */
+
+.galeria-proyectos {
+    .contenedor-galeria {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .tarjeta-galeria {
+        overflow: hidden;
+        background-color: v.$color-fondo;
+        border-radius: v.$radio-tarjeta;
+        text-align: center;
+        padding-bottom: 1rem;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            padding: 0 1rem;
+        }
+
+        p {
+            padding: 0 1rem;
+            margin-bottom: 0;
+        }
+    }
+}
+
+/* Adaptación de la galería para tabletas */
+@media (min-width: 768px) {
+    .galeria-proyectos {
+        .contenedor-galeria {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+}
+
+/* Adaptación de la galería para escritorio */
+@media (min-width: 1024px) {
+    .galeria-proyectos {
+        .contenedor-galeria {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+    }
+}
+
+/* TARJETAS DE SERVICIOS - PÁGINA SERVICIOS */
+
+.tarjeta-servicio {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 12px;
+
+    .imagen-servicio {
+        display: block;
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: v.$radio-tarjeta;
+    }
+
+    .card-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        padding: 1rem 0 0;
+    }
+
+    .card-title {
+        min-height: 3.5rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .card-text {
+        flex-grow: 1;
+    }
+
+    .btn {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+}

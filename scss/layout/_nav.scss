@@ -9,14 +9,26 @@
     background-color: v.$color-oscuro-nav;
 
     .navbar-brand {
-        color: v.$color-blanco;
-        font-family: v.$fuente-principal;
-        font-size: v.$fuente-marca;
-        font-weight: 700;
-        white-space: normal;
-        line-height: 1.3;
-        max-width: 85%;
-    }
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: v.$color-blanco;
+  font-family: v.$fuente-principal;
+  font-size: v.$fuente-marca;
+  font-weight: 700;
+  white-space: nowrap;
+
+  strong {
+    font-weight: 700;
+  }
+
+  span {
+    padding-left: 0.85rem;
+    border-left: 2px solid v.$color-acento;
+    font-size: 0.85rem;
+    font-weight: 500;
+  }
+}
 
     .nav-link {
         color: v.$color-blanco;
@@ -28,11 +40,11 @@
 
         &:hover,
         &:focus {
-            color: v.$color-acento-nav;
+            color: v.$color-acento;
         }
 
         &:focus {
-            outline: 2px solid v.$color-acento-nav;
+            outline: 2px solid v.$color-acento;
             outline-offset: 3px;
         }
 
@@ -55,8 +67,24 @@
 @media (max-width: 991.98px) {
     .navbar-navar {
         .navbar-brand {
-            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            min-width: 0;
             max-width: calc(100% - 60px);
+            white-space: normal;
+            font-size: 1.1rem;
+            gap: 0.5rem;
+
+            strong {
+                flex-shrink: 0;
+            }
+
+            span {
+                min-width: 0;
+                padding-left: 0.5rem;
+                font-size: 0.7rem;
+                line-height: 1.3;
+            }
         }
 
         .navbar-toggler {
@@ -69,6 +97,25 @@
 
         .nav-link {
             padding: 0.65rem 0.25rem;
+        }
+    }
+}
+
+/* Distribución de la navbar en escritorio */
+@media (min-width: 992px) {
+    .header-principal > nav {
+        flex: 1 1 auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .navbar-navar {
+        .navbar-collapse {
+            justify-content: flex-end;
+        }
+
+        .navbar-nav {
+            margin-left: auto;
         }
     }
 }
@@ -90,7 +137,7 @@
         padding: 12px;
         bottom: 25px;
 
-        h3 {
+        h2 {
             color: v.$color-blanco;
             font-family: v.$fuente-principal;
             font-size: v.$fuente-marca;
@@ -100,12 +147,23 @@
     }
 
     .carousel-indicators {
-        z-index: 20;
+    z-index: 20;
 
-        [data-bs-target] {
-            background-color: v.$color-acento;
-        }
+    [data-bs-target] {
+        background-color: v.$color-acento;
+        width: 38px;
+        height: 6px;
+        margin-right: 5px;
+        margin-left: 5px;
+        opacity: 0.65;
+        border: 0;
+        border-radius: 3px;
     }
+
+    .active {
+        opacity: 1;
+    }
+}
 
     .carousel-control-prev-icon,
     .carousel-control-next-icon {
@@ -113,18 +171,18 @@
         background-color: v.$color-oscuro-nav;
         border-radius: 50%;
         background-size: 55% 55%;
-        width: 3rem;
-        height: 3rem;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+        width: 3.5rem;
+        height: 3.5rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
     }
 
     .carousel-control-prev,
     .carousel-control-next {
-        width: 10%;
+        width: 12%;
         opacity: 1;
 
-        &:hover {
-            opacity: 0.8;
+            &:hover {
+            opacity: 0.85;
         }
     }
 }
@@ -140,7 +198,7 @@
             bottom: 12px;
             padding: 8px;
 
-            h3 {
+            h2 {
                 font-size: 0.9rem;
             }
         }
