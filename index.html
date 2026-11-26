@@ -1,203 +1,442 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>NAVAR | Arquitectura, Diseño y Construcción</title>
-    <meta name="description" content="Arquitectura, diseño, construcción y mantenimiento con NAVAR. Conoce nuestros servicios y soluciones para tus proyectos.">
+
+    <meta name="description"
+        content="NAVAR ofrece servicios profesionales de arquitectura, diseño arquitectónico, construcción, ejecución de obras y mantenimiento locativo.">
+
+    <meta name="keywords"
+        content="arquitectura, diseño arquitectónico, construcción, ejecución de obras, mantenimiento locativo, NAVAR">
+
+    <meta name="author" content="Elías Navarro">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+        rel="stylesheet">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
 
     <link rel="stylesheet" href="styles/styles.css">
 </head>
+
 <body class="layout-grid">
- 
-<header class="header-principal">
-    <nav class="navbar navbar-expand-lg navbar-dark navbar-navar">
-        <div class="container-fluid">
 
-            <a class="navbar-brand marca" href="index.html">
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header-principal">
+
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-navar">
+            <div class="container-fluid">
+
+                <a class="navbar-brand marca" href="index.html" aria-label="NAVAR, página de inicio">
+                    <strong>NAVAR</strong>
+                    <span>Arquitectura, Diseño y Construcción</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Abrir o cerrar el menú de navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link active"
+                                aria-current="page"
+                                href="index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/sobre-mi.html">
+                                Sobre mí
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/proyectos.html">
+                                Proyectos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/servicios.html">
+                                Servicios
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/contacto.html">
+                                Contacto
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- PRESENTACIÓN Y CARRUSEL -->
+        <section class="seccion-principal seccion-inicio animacion-entrada">
+
+            <div class="presentacion-inicio">
+
+
+                <h1 class="animate__animated animate__fadeInDown">
+                    Bienvenidos a NAVAR
+                </h1>
+
+                <p>
+                    Somos una propuesta profesional enfocada en Arquitectura,
+                    Diseño y Construcción, orientada al desarrollo de espacios
+                    funcionales, seguros y acordes con las necesidades de cada proyecto.
+                </p>
+
+            </div>
+
+
+            <!-- CARRUSEL DE IMÁGENES -->
+            <div id="carouselNavar"
+                class="carousel slide carousel-fade carrusel-inicio"
+                data-bs-ride="carousel"
+                data-bs-interval="5000"
+                aria-label="Presentación visual de NAVAR">
+
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+
+                    <button type="button"
+                        data-bs-target="#carouselNavar"
+                        data-bs-slide-to="0"
+                        class="active"
+                        aria-current="true"
+                        aria-label="Barranquilla">
+
+                    </button>
+
+                    <button type="button"
+                        data-bs-target="#carouselNavar"
+                        data-bs-slide-to="1"
+                        aria-label="Arquitectura y diseño">
+
+                    </button>
+
+                    <button type="button"
+                        data-bs-target="#carouselNavar"
+                        data-bs-slide-to="2"
+                        aria-label="Construcción y ejecución de obras">
+
+                    </button>
+
+                </div>
+
+
+                <!-- Diapositivas -->
+                <div class="carousel-inner">
+
+                    <!-- Imagen 1: Barranquilla -->
+                    <div id="barranquilla" class="carousel-item active">
+
+                        <img src="img/A-Barranquilla-panoramica-optimizada.jpg"
+                            class="d-block w-100 imagen-carousel"
+                            alt="Vista panorámica urbana de Barranquilla, Colombia">
+
+                        <div class="carousel-caption">
+                            <h2>Identidad regional</h2>
+                            <p>Desarrollo urbano y entorno arquitectónico</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Imagen 2: Arquitectura y diseño -->
+                    <div id="diseno" class="carousel-item">
+
+                        <img src="img/arquitectura-diseno.jpg"
+                            class="d-block w-100 imagen-carousel"
+                            alt="Espacio arquitectónico contemporáneo y diseño">
+
+                        <div class="carousel-caption">
+                            <h2>Arquitectura y diseño</h2>
+                            <p>Creatividad, funcionalidad y planificación</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Imagen 3: Construcción -->
+                    <div id="construccion" class="carousel-item">
+
+                        <img src="img/construccion-obras.jpg"
+                            class="d-block w-100 imagen-carousel"
+                            alt="Proceso de construcción y ejecución de obras">
+
+                        <div class="carousel-caption">
+                            <h2>Construcción y ejecución de obras</h2>
+                            <p>Desarrollo y materialización de proyectos</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Control anterior -->
+                <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselNavar"
+                    data-bs-slide="prev"
+                    aria-label="Imagen anterior">
+
+                    <span class="carousel-control-prev-icon"
+                        aria-hidden="true">
+                    </span>
+
+                </button>
+
+
+                <!-- Control siguiente -->
+                <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselNavar"
+                    data-bs-slide="next"
+                    aria-label="Imagen siguiente">
+
+                    <span class="carousel-control-next-icon"
+                        aria-hidden="true">
+                    </span>
+
+                </button>
+
+            </div>
+
+
+
+        </section>
+
+
+
+        <!-- SERVICIOS DESTACADOS -->
+        <section id="servicios-destacados" class="seccion-principal seccion-servicios-inicio animacion-entrada">
+
+            <div class="encabezado-servicios-inicio">
+
+
+                <h2>Nuestros servicios</h2>
+
+                <p>
+                    Soluciones profesionales orientadas al diseño,
+                    ejecución y conservación de espacios.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4 contenedor-servicios-inicio">
+
+                <!-- SERVICIO 1: ARQUITECTURA -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="card tarjeta-servicio-inicio h-100">
+
+                        <img src="img/arquitectura-diseno.jpg"
+                            class="card-img-top imagen-servicio-inicio"
+                            alt="Arquitectura y diseño de espacios">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                Diseño arquitectónico
+                            </h3>
+
+                            <p class="card-text">
+                                Desarrollo de propuestas arquitectónicas
+                                adaptadas a las necesidades y características
+                                de cada proyecto.
+                            </p>
+
+                            <a href="pages/servicios.html"
+                                class="btn btn-servicio-inicio">
+                                Conocer servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- SERVICIO 2: CONSTRUCCIÓN -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="card tarjeta-servicio-inicio h-100">
+
+                        <img src="img/D2.Construcción y ejecución de obras.jpeg"
+                            class="card-img-top imagen-servicio-inicio"
+                            alt="Construcción y ejecución de obras">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                Construcción y ejecución de obras
+                            </h3>
+
+                            <p class="card-text">
+                                Acompañamiento y ejecución de proyectos
+                                de construcción y adecuación de espacios.
+                            </p>
+
+                            <a href="pages/servicios.html"
+                                class="btn btn-servicio-inicio">
+                                Conocer servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- SERVICIO 3: MANTENIMIENTO -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <article class="card tarjeta-servicio-inicio h-100">
+
+                        <img src="img/D3. Mantenimiento locativo.jpeg"
+                            class="card-img-top imagen-servicio-inicio"
+                            alt="Mantenimiento y adecuación locativa">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                Mantenimiento locativo
+                            </h3>
+
+                            <p class="card-text">
+                                Conservación, adecuación y mantenimiento
+                                de espacios para garantizar su funcionalidad.
+                            </p>
+
+                            <a href="pages/servicios.html"
+                                class="btn btn-servicio-inicio">
+                                Conocer servicio
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-principal">
+
+        <div class="contenido-footer">
+
+            <p class="marca-footer">
                 NAVAR | Arquitectura, Diseño y Construcción
-            </a>
-
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menuPrincipal"
-                aria-controls="menuPrincipal"
-                aria-expanded="false"
-                aria-label="Abrir o cerrar el menú de navegación">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="menuPrincipal">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active"
-                           aria-current="page"
-                           href="index.html">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/sobre-mi.html">Sobre mí</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/proyectos.html">Proyectos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/servicios.html">Servicios</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/contacto.html">Contacto</a>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
-    </nav>
-</header>
-
-<main>
-    <section class="seccion-principal animacion-entrada">
-        <h1 class="animate__animated animate__fadeInDown">Bienvenidos a NAVAR</h1>
-        <p>
-            Somos una propuesta profesional enfocada en Arquitectura, Diseño y Construcción,
-            orientada al desarrollo de espacios funcionales, seguros y acordes con las
-            necesidades de cada proyecto.
-        </p>
-      
-<div id="carouselNavar" class="carousel slide carousel-fade"
-     data-bs-ride="carousel">
-
-    <!-- Indicadores de las diapositivas -->
-    <div class="carousel-indicators">
-        <button type="button" data-bs-target="#carouselNavar"
-            data-bs-slide-to="0" class="active"
-            aria-current="true" aria-label="Diapositiva 1"></button>
-
-        <button type="button" data-bs-target="#carouselNavar"
-            data-bs-slide-to="1"
-            aria-label="Diapositiva 2"></button>
-
-        <button type="button" data-bs-target="#carouselNavar"
-            data-bs-slide-to="2"
-            aria-label="Diapositiva 3"></button>
-    </div>
-
-    <!-- Imágenes del carousel -->
-    <div class="carousel-inner">
-
-        <div id="construccion" class="carousel-item active">
-            <img src="img/construccion-obras.jpg"
-                class="d-block w-100 imagen-carousel"
-                alt="Construcción y ejecución de obras">
-            <div class="carousel-caption">
-                <h3>Construcción y ejecución de obras</h3>
-            </div>
-        </div>
-
-        <div id="diseno" class="carousel-item">
-            <img src="img/arquitectura-diseno.jpg"
-                class="d-block w-100 imagen-carousel"
-                alt="Proyecto de arquitectura y diseño">
-            <div class="carousel-caption">
-                <h3>Arquitectura y diseño</h3>
-            </div>
-        </div>
-
-        <div id="mantenimiento" class="carousel-item">
-            <img src="img/adecuacion-mantenimiento.jpg"
-                class="d-block w-100 imagen-carousel"
-                alt="Adecuación y mantenimiento de espacios">
-            <div class="carousel-caption">
-                <h3>Adecuación y mantenimiento</h3>
-            </div>
-        </div>
-
-    </div>
-
-    <!-- Botón anterior -->
-    <button class="carousel-control-prev" type="button"
-        data-bs-target="#carouselNavar" data-bs-slide="prev"
-        aria-label="Imagen anterior">
-        <span class="carousel-control-prev-icon"
-              aria-hidden="true"></span>
-    </button>
-
-    <!-- Botón siguiente -->
-    <button class="carousel-control-next" type="button"
-        data-bs-target="#carouselNavar" data-bs-slide="next"
-        aria-label="Imagen siguiente">
-        <span class="carousel-control-next-icon"
-              aria-hidden="true"></span>
-    </button>
-
-</div>
-
-<p class="texto-carousel">
-    Arquitectura, diseño y construcción como parte integral
-    del desarrollo de nuestros proyectos.
-</p>
-  
-    </section>
-
-    <section class="seccion-principal animacion-entrada">
-        <h2>Nuestros servicios</h2>
-
-        <div class="contenedor-servicios">
-
-        <article>
-            <h3>Diseño Arquitectónico</h3>
-            <p>
-                Desarrollo de propuestas arquitectónicas adaptadas a las necesidades
-                y características de cada proyecto.
             </p>
-        </article>
 
-        <article>
-            <h3>Construcción y Ejecución de Obras</h3>
-            <p>
-                Acompañamiento y ejecución de proyectos de construcción,
-                adecuación y mantenimiento de espacios.
+
+            <div class="enlaces-footer">
+
+                <a href="mailto:arq.eliasnavarro@gmail.com">
+                    Correo electrónico
+                </a>
+
+                <a href="https://wa.me/573164415152"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    WhatsApp
+                </a>
+
+                <a href="https://www.facebook.com/arq.elias.navarro"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Facebook
+                </a>
+
+                <a href="https://www.linkedin.com/in/elias-navarro-romero/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+            </div>
+
+            <p class="copyright-footer">
+                &copy; 2026 NAVAR | Todos los derechos reservados.
             </p>
-        </article>
 
         </div>
-    </section>
-</main> 
-<footer class="footer-principal">
-    <p>&copy; 2026 NAVAR | Arquitectura, Diseño y Construcción</p>
 
-    <p>
-        Síguenos en:
-        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-    </p>
-</footer>  
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </footer>
 
-<script>
-    const carrusel = document.getElementById('carouselNavar');
 
-    const destinos = {
-        '#construccion': 0,
-        '#diseno': 1,
-        '#mantenimiento': 2
-    };
 
-    const destino = destinos[window.location.hash];
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
 
-    if (carrusel && destino !== undefined) {
-        const instancia = bootstrap.Carousel.getOrCreateInstance(carrusel);
-        instancia.to(destino);
-    }
-</script>
+
+    <!-- NAVEGACIÓN INTERNA DEL CARRUSEL -->
+    <script>
+
+        const carrusel = document.getElementById("carouselNavar");
+
+        const destinos = {
+            "#barranquilla": 0,
+            "#diseno": 1,
+            "#construccion": 2
+        };
+
+        const destino = destinos[window.location.hash];
+
+        if (carrusel && destino !== undefined) {
+
+            const instancia = bootstrap.Carousel.getOrCreateInstance(carrusel);
+
+            instancia.to(destino);
+
+        }
+
+    </script>
 
 </body>
 </html>
