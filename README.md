@@ -39,11 +39,14 @@ Este comando compila `scss/main.scss` y genera o actualiza `styles/styles.css`, 
 
 Para que los cambios realizados en los archivos SCSS se reflejen en el sitio, es necesario volver a ejecutar el comando de compilación.
 
+
 ## Publicación
 
-El sitio web está publicado mediante GitHub Pages.
+El sitio web NAVAR está desplegado en producción mediante Vercel.
 
-**URL del sitio publicado:** https://eliastnavarro.github.io/navar-desarrollo-web/
+**URL del sitio publicado:** https://navar-desarrollo-web.vercel.app/
+
+**Repositorio:** https://github.com/eliastnavarro/navar-desarrollo-web
 
 ## Autor
 
