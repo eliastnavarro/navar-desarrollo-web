@@ -23,7 +23,7 @@ El sitio reúne información sobre mi perfil profesional, los servicios ofrecido
 - `scss/`: archivos fuente SCSS organizados por responsabilidades.
 - `scss/main.scss`: archivo principal que importa los módulos SCSS.
 - `styles/styles.css`: hoja de estilos compilada utilizada por las páginas HTML.
-- `img/`: recursos gráficos del sitio.
+- `assets/`: recursos gráficos del sitio.
 
 ## Compilación de Sass
 

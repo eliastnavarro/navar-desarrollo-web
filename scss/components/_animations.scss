@@ -28,8 +28,9 @@
 
 /* Respeto por la preferencia de movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
-    .animacion-entrada {
-        animation: none;
+    .animacion-entrada,
+    .animate__animated {
+        animation: none !important;
         opacity: 1;
         transform: none;
     }
